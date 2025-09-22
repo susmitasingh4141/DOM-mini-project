@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>World Countries — DOM Mini Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>🌍 World Countries List</h1>
+    <p>DOM mini-project: visualize, search, filter, and sort the countries array</p>
+    <div class="chips">
+      <span class="chip"><span class="dot c1"></span><span id="totalChip">Total countries: 0</span></span>
+      <span class="chip"><span class="dot c2"></span><span id="foundChip">Found: 0</span></span>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="controls">
+    <input id="search" type="text" placeholder="🔎 Search countries…" />
+    <button id="startsWithBtn" class="btn active" type="button">Starts With</button>
+    <button id="containsBtn" class="btn" type="button">Contains</button>
+    <button id="sortBtn" class="btn sort" type="button" aria-pressed="false">Sort A–Z <span id="sortArrow">↑</span></button>
+  </section>
+
+  <p class="hint" id="hint">Type to filter…</p>
+
+  <main class="grid" id="grid" aria-live="polite"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>

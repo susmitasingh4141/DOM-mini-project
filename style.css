@@ -1,0 +1,57 @@
+:root {
+  --bg:#e57214; --ink:#0f172a; --muted:#64748b;
+  --chip-bg:#ed9c67; --chip-ink:#0f172a;
+  --accent:#2563eb; --accent-2:#10b981;
+  --tile:#e987bd; --tile-bd:#4af063;
+}
+* { box-sizing:border-box }
+body {
+  margin:0; font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial;
+  background: var(--bg); color: var(--ink);
+  padding: 26px 14px 40px;
+}
+
+/* header */
+.hero { text-align:center; max-width:980px; margin:0 auto 18px; }
+.hero h1 { margin:.2rem 0; letter-spacing:.4px; font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem) }
+.hero p { margin:.3rem 0 .8rem; color:var(--muted) }
+.chips { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin:8px 0 6px }
+.chip {
+  background: var(--chip-bg); color: var(--chip-ink);
+  padding:8px 12px; border-radius:999px; font-weight:600; font-size:.95rem;
+  display:inline-flex; align-items:center; gap:8px; border:1px solid #cbd5e1;
+}
+.chip .dot { width:8px; height:8px; border-radius:50% }
+.dot.c1 { background: var(--accent) } .dot.c2 { background: var(--accent-2) }
+
+/* controls */
+.controls {
+  max-width:980px; margin: 10px auto 14px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center
+}
+.controls input[type="text"] {
+  width:min(560px, 90vw); padding:12px 14px; border-radius:12px; border:1px solid #cbd5e1; outline:none;
+  box-shadow:0 2px 10px rgba(0,0,0,.03); font-size:1rem;
+}
+.btn {
+  border:1px solid #d739b2; background:#21b868; padding:10px 12px; border-radius:10px; cursor:pointer;
+  font-weight:600;
+}
+.btn:hover { border-color: var(--accent) }
+.btn.active { border-color: var(--accent); color: var(--accent) }
+.btn.sort { display:flex; align-items:center; gap:6px }
+
+/* grid */
+.grid {
+  max-width: 1080px; margin: 0 auto; display:grid; gap:10px;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+.tile {
+  background: var(--tile); border:1px solid var(--tile-bd); border-radius:10px;
+  padding:14px 10px; text-align:center; font-weight:800; text-transform:uppercase; letter-spacing:.5px;
+  box-shadow:0 4px 12px rgba(213, 53, 53, 0.04); user-select:none; transition:.15s transform, .15s box-shadow;
+}
+.tile:hover { transform: translateY(-2px); box-shadow:0 12px 20px rgba(173, 42, 42, 0.08) }
+mark { background:#e3f42e; padding:0 .12em; border-radius:3px }
+
+/* helper text */
+.hint { text-align:center; color:var(--muted); margin: 12px 0 18px; font-size:.95rem }
